@@ -1,0 +1,48 @@
+:root {
+    color-scheme: light;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans CJK JP", system-ui, sans-serif;
+    color: #18223a;
+    background: #f6f8fc;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+.gate {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    padding: 1.25rem;
+}
+.gate-content {
+    width: min(100%, 31rem);
+    padding: clamp(1.35rem, 6vw, 2.5rem);
+    border: 1px solid #dce2ed;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 3px 9px #293d6610;
+}
+.mark {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: .9rem;
+    border-radius: 9px;
+    color: #fff;
+    background: #184ec8;
+    font-weight: 800;
+}
+h1 { margin: 0 0 .55rem; font-size: 1.5rem; line-height: 1.35; }
+p { margin: 0; color: #536077; line-height: 1.7; }
+.gate[data-error="true"] p { color: #7b3040; }
+noscript p { margin-top: .75rem; }
+iframe {
+    display: block;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    margin: 0;
+    border: 0;
+    background: #f6f8fc;
+}
